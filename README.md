@@ -52,31 +52,23 @@ resume-analyzer/
 │
 ├── data/
 │   ├── sample_resume.pdf
-│   └── job_description.txt
+│ 
 │
 ├── notebooks/
-│   ├── 01_resume_extraction.ipynb
-│   ├── 02_preprocessing.ipynb
-│   ├── 03_skill_extraction.ipynb
-│   ├── 04_ats_scoring.ipynb
-│   └── 05_job_matching.ipynb
+│   ├── resume_analyser.ipynb
+│   
 │
 ├── src/
 │   ├── resume_parser.py
 │   ├── preprocess.py
 │   ├── skill_extractor.py
 │   ├── scoring.py
-│   ├── matcher.py
+│   ├── matching.py
 │
-├── utils/
-│   ├── config.py
-│   └── helpers.py
 │
-├── outputs/
-│   ├── results.json
-│   └── logs.txt
 │
 ├── app.py
+├── run.py
 ├── requirements.txt
 └── README.md
 ```
